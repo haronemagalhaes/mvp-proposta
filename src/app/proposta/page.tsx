@@ -58,7 +58,6 @@ export default function Page() {
           </p>
         </header>
 
-        {/* Upload do template */}
         <section
           style={{
             marginBottom: "1.5rem",
@@ -88,7 +87,6 @@ export default function Page() {
           <UploadTemplate arquivo={nomeArquivo} onUpload={enviarTemplate} />
         </section>
 
-        {/* Erro */}
         {erro && (
           <div
             style={{
@@ -105,14 +103,13 @@ export default function Page() {
           </div>
         )}
 
-        {/* Formulário */}
         <form
           onSubmit={(e) => {
             e.preventDefault();
             gerarDocumento();
           }}
         >
-          {/* Dados da Proposta */}
+
           <Secao titulo="Dados da Proposta">
             <Campo
               rotulo="Nome do Cliente"
@@ -129,7 +126,7 @@ export default function Page() {
             />
           </Secao>
 
-          {/* Localização do Sistema */}
+     
           <Secao titulo="Localização do Sistema">
             <Campo
               rotulo="Estado"
@@ -169,7 +166,7 @@ export default function Page() {
             />
           </Secao>
 
-          {/* Características gerais do sistema */}
+ 
           <Secao titulo="Características gerais do sistema">
             <Campo
               rotulo="Potência do sistema (kWp)"
@@ -203,7 +200,6 @@ export default function Page() {
             />
           </Secao>
 
-          {/* Conexão com a rede */}
           <Secao titulo="Conexão com a rede">
             <Campo
               rotulo="Tipo de sistema"
@@ -232,7 +228,6 @@ export default function Page() {
             />
           </Secao>
 
-          {/* Estrutura de apoio */}
           <Secao titulo="Estrutura de apoio">
             <Campo
               rotulo="Inclinação (°)"
@@ -254,7 +249,6 @@ export default function Page() {
             />
           </Secao>
 
-          {/* Geração e consumo */}
           <Secao titulo="Geração e consumo">
             <Campo
               rotulo="Geração média mensal (kWh)"
@@ -270,7 +264,6 @@ export default function Page() {
             />
           </Secao>
 
-          {/* Investimento e condições comerciais */}
           <Secao titulo="Investimento e condições comerciais">
             <Campo
               rotulo="Valor total da proposta (R$)"
@@ -316,7 +309,6 @@ export default function Page() {
             />
           </Secao>
 
-          {/* Retorno e economia */}
           <Secao titulo="Retorno e economia">
             <Campo
               rotulo="Economia total estimada (R$)"
